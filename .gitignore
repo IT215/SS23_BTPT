@@ -1,0 +1,15 @@
+# Môi trường ảo
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Biến môi trường / secret
+.env
+
+# Database SQLite
+*.db
+
+# macOS
+.DS_Store

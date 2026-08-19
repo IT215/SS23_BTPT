@@ -1,0 +1,10 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+sqlalchemy>=2.0.30
+pymysql>=1.1.0  # driver kết nối MySQL
+sqlalchemy-utils>=0.41.0  # create_database / database_exists
+bcrypt>=4.1.0
+PyJWT>=2.8.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+httpx2>=2.10.0  # bắt buộc để dùng TestClient (viết test)
